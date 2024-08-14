@@ -14,7 +14,7 @@ Có ba loại attributes như:
 
 Loại attribute này hỗ trợ hầu hết bất kỳ các entity trong nền tảng: Device, Asset, Customer,... Server-side attributes là những thứ bạn có thể cấu hình thông qua Administrator UI hay REST API. Firmware của thiết bị không thể truy cập vào server-side attribute.
 
-![[server-side-attributes.svg]]
+![](assets/img/server-side-attributes.svg)
 
 ### Administration UI
 

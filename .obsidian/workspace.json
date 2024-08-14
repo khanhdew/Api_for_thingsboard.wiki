@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9e2fe7aee74f8f8b",
+        "id": "620ff21bd6ccceb2",
         "type": "tabs",
         "children": [
           {
-            "id": "ab4de11864845b98",
+            "id": "0ef13fb090fe839b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -133,8 +133,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -146,20 +145,21 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ab4de11864845b98",
+  "active": "0ef13fb090fe839b",
   "lastOpenFiles": [
-    "Key concepts/Device Profiles.md",
-    "Key concepts/Attributes.md",
-    "Home.md",
-    "assets/img/server-side-attributes.svg",
     "assets/img/entities-and-relations.svg",
+    "assets/img/server-side-attributes.svg",
+    "Key concepts/Attributes.md",
+    "assets/img/entities-and-relations.md",
+    "Key concepts/Entities and relations.md",
+    "Key concepts/Device Profiles.md",
+    "Home.md",
     "assets/img",
     "assets",
     "Untitled.md",
     "Untitled.canvas",
     "Key concepts/Assets Profiles.md",
     "Key concepts/Tenant Profiles.md",
-    "Key concepts/Entities and relations.md",
     "Welcome.md",
     "Key concepts"
   ]

@@ -30,7 +30,8 @@ Relations giúp mô hình hóa các đối tượng thực thế trong Thingsboa
 
 Thì hình sau là một ví dụ của những entities đó được cấu hình và lưu trữ trong Thingsboard:
 
-![[entities-and-relations.svg]]
+![](assets/img/entities-and-relations.svg)
+
 
 Để thêm hoăc xóa assets và quản lý asset relations chúng ta có thể cấu hình những thực thể này trong Administration UI. Bạn cũng có thể sử dụng các REST API để tạo những entities và relations.
 
