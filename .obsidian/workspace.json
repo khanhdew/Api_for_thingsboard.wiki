@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Key concepts/Attributes.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Key concepts/Attributes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Key concepts/Attributes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Key concepts/Attributes.md"
               }
             }
           }
@@ -133,7 +133,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -147,13 +148,13 @@
   },
   "active": "0ef13fb090fe839b",
   "lastOpenFiles": [
+    "Home.md",
     "Key concepts/Entities and relations.md",
     "assets/img/entities-and-relations.svg",
     "assets/img/server-side-attributes.svg",
     "Key concepts/Attributes.md",
     "assets/img/entities-and-relations.md",
     "Key concepts/Device Profiles.md",
-    "Home.md",
     "assets/img",
     "assets",
     "Untitled.md",

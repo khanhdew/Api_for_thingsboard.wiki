@@ -25,15 +25,32 @@ Loại attribute này hỗ trợ hầu hết bất kỳ các entity trong nền 
 Ta cũng có thể lấy các attributes qua các phương thức REST API.
 
 Trước hết, ta cần phải lấy được JWT Token bằng cách
-```
+```bash
 curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' -d '{"username":"tenant@thingsboard.org", "password":"tenant"}' 'http://THINGSBOARD_URL/api/auth/login'
 ```
 
 Sau đó để thêm các attribute bằng cách 
-```
+```bash
 curl -v 'https://thingsboard.cloud/api/plugins/telemetry/DEVICE/ad17c410-914c-11eb-af0c-d5862211a5f6/SERVER_SCOPE' \
 -H 'x-authorization: Bearer $YOUR_JWT_TOKEN_HERE' \
 -H 'content-type: application/json' \
 --data-raw '{"newAttributeName":"newAttributeValue"}'
 ```
 
+Tương tự như vậy bạn có thể lấy tất cả các server-side attributes bằng cách
+```bash
+curl -v -X GET 'https://thingsboard.cloud/api/plugins/telemetry/DEVICE/ad17c410-914c-11eb-af0c-d5862211a5f6/values/attributes/SERVER_SCOPE' \
+  -H 'x-authorization: Bearer $YOUR_JWT_TOKEN_HERE' \
+  -H 'content-type: application/json'
+```
+
+Và output cùa câu lệnh trên bạn sẽ nhận được là 
+```JSON
+[
+    {
+        "lastUpdateTs": 1617633139380,
+        "key": "newAttributeName",
+        "value": "newAttributeValue"
+    }
+]
+```

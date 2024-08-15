@@ -6,3 +6,4 @@ Welcome to the Api_for_thingsboard wiki!
 	- [[Device Profiles]]
 	- [[Entities and relations]]
 	- [[Tenant Profiles]]
+	
