@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Key concepts/Attributes.md",
+                "file": "Key concepts/Telemetry.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Key concepts/Attributes.md",
+                "file": "Key concepts/Telemetry.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Key concepts/Attributes.md",
+                "file": "Key concepts/Telemetry.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Key concepts/Attributes.md"
+                "file": "Key concepts/Telemetry.md"
               }
             }
           }
@@ -148,11 +148,15 @@
   },
   "active": "0ef13fb090fe839b",
   "lastOpenFiles": [
+    "Key concepts/Tenant Profiles.md",
     "Home.md",
+    "Key concepts/Telemetry.md",
+    "Key concepts/Attributes.md",
+    "assets/img/client-side-attributes.svg",
+    "assets/img/shared-attributes.svg",
     "Key concepts/Entities and relations.md",
     "assets/img/entities-and-relations.svg",
     "assets/img/server-side-attributes.svg",
-    "Key concepts/Attributes.md",
     "assets/img/entities-and-relations.md",
     "Key concepts/Device Profiles.md",
     "assets/img",
@@ -160,7 +164,6 @@
     "Untitled.md",
     "Untitled.canvas",
     "Key concepts/Assets Profiles.md",
-    "Key concepts/Tenant Profiles.md",
     "Welcome.md",
     "Key concepts"
   ]
