@@ -69,7 +69,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b628b5917e93f6f0",
@@ -146,12 +147,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0ef13fb090fe839b",
+  "active": "1de0e8cf3fbce56b",
   "lastOpenFiles": [
+    "Key concepts/Attributes.md",
+    "Key concepts/Telemetry.md",
     "Key concepts/Tenant Profiles.md",
     "Home.md",
-    "Key concepts/Telemetry.md",
-    "Key concepts/Attributes.md",
     "assets/img/client-side-attributes.svg",
     "assets/img/shared-attributes.svg",
     "Key concepts/Entities and relations.md",
