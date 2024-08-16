@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Key concepts/Telemetry.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -69,8 +69,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b628b5917e93f6f0",
@@ -86,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Key concepts/Telemetry.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Key concepts/Telemetry.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Key concepts/Telemetry.md"
+                "file": "Home.md"
               }
             }
           }
@@ -147,24 +146,25 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1de0e8cf3fbce56b",
+  "active": "0ef13fb090fe839b",
   "lastOpenFiles": [
-    "Key concepts/Attributes.md",
+    "Key concepts/Alarms.md",
     "Key concepts/Telemetry.md",
-    "Key concepts/Tenant Profiles.md",
+    "Key concepts/Entities and relations.md",
+    "Key concepts/Device Profiles.md",
+    "Key concepts/Assets Profiles.md",
     "Home.md",
+    "Key concepts/Attributes.md",
+    "Key concepts/Tenant Profiles.md",
     "assets/img/client-side-attributes.svg",
     "assets/img/shared-attributes.svg",
-    "Key concepts/Entities and relations.md",
     "assets/img/entities-and-relations.svg",
     "assets/img/server-side-attributes.svg",
     "assets/img/entities-and-relations.md",
-    "Key concepts/Device Profiles.md",
     "assets/img",
     "assets",
     "Untitled.md",
     "Untitled.canvas",
-    "Key concepts/Assets Profiles.md",
     "Welcome.md",
     "Key concepts"
   ]

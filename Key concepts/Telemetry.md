@@ -125,5 +125,17 @@ Sau đó bạn có thể gửi các subscription commands và nhận subscriptio
 - **entityType** - loại entity duy nhất. Hỗ trợ nhiều loại entities như: TENANT, CUSTOMER, USER, DASHBOARD, ASSET, DEVICE, ALARM
 - **entityID** - mã định danh thực thể duy nhất
 - **keys** - một list các data keys
-- timeWindow - khoảng thời gian để fetch cho time-series subscriptions(tính bằng miliseconds). Dữ liệu sẽ đươc fetch trong khoảng **[now()-timeWindow, now()]**
-- startTs - thời gian bắt đầu 
+- **timeWindow** - khoảng thời gian để fetch cho time-series subscriptions(tính bằng miliseconds). Dữ liệu sẽ đươc fetch trong khoảng **[now()-timeWindow, now()]**
+- **startTs** - thời gian bắt đầu 
+- **endTs** - thời gian kết thúc
+
+Ví dụ:
+```JSON
+{
+	entityType: "DEVICE",
+	entityId: entityId,
+	scope: "LATEST_TELEMETRY",
+	cmdId: 10,
+	type: "TIMESERIES"
+}
+```

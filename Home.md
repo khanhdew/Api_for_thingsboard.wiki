@@ -7,4 +7,4 @@ Welcome to the Api_for_thingsboard wiki!
 	- [[Entities and relations]]
 	- [[Tenant Profiles]]
 	- [Telemetry](Telemetry.md)
-	- 
+	- [Alarms](Alarms.md)
