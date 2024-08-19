@@ -6,8 +6,9 @@ Welcome to the Api_for_thingsboard wiki!
 	- [[Device Profiles]]
 	- [[Entities and relations]]
 	- [[Tenant Profiles]]
-	- [Telemetry](Telemetry.md)
-	- [Alarms](Alarms.md)
+	- [[Telemetry]]
+	- [[Alarms]]
 - TBMQ
-	- [TBMQ](TBMQ.md)
-	- [Security](Security.md)
+	- [[TBMQ]]
+	- [[Security]]
+	
